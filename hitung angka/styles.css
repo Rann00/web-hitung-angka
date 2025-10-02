@@ -1,0 +1,116 @@
+/* Reset default margin dan padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styling untuk body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Styling untuk kontainer utama */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out; /* Animasi fade-in */
+}
+
+/* Animasi fade-in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Styling untuk heading */
+h1 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 20px;
+    animation: slideIn 1s ease-out; /* Animasi slide-in */
+}
+
+/* Animasi slide-in */
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Styling untuk pesan game */
+p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Styling untuk form */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Styling untuk label */
+label {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* Styling untuk input field */
+input[type="number"] {
+    font-size: 1rem;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 10px;
+    transition: border-color 0.3s; /* Transisi warna border */
+}
+
+/* Efek fokus untuk input field */
+input[type="number"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Styling untuk button */
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s; /* Transisi warna background dan transformasi */
+}
+
+/* Efek hover untuk button */
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); /* Memperbesar sedikit saat hover */
+}
+
+/* Efek tekan pada button */
+button:active {
+    transform: scale(0.98); /* Mengecil sedikit saat diklik */
+}
